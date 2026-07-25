@@ -1,0 +1,9 @@
+{
+  "name": "feishu-sidebarplugin-xiaohongshudata",
+  "version": "20260725",
+  "description": "Fetch Xiaohongshu note details and author notes, then fill data into Feishu Base.",
+  "output": "dist",
+  "main": "dist/index.html",
+  "author": "ccailab",
+  "license": "UNLICENSED"
+}

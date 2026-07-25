@@ -1,0 +1,19 @@
+{
+  "name": "Xiaohongshu Note Data Assistant",
+  "version": "20260725",
+  "description": "Fetch Xiaohongshu note details and author notes, then fill data into Feishu Base.",
+  "author": "ccailab",
+  "homepage": "https://www.ccailab.top",
+  "permissions": [
+    "bitable:app"
+  ],
+  "main": "dist/index.html",
+  "output": "dist",
+  "apiBaseUrl": "https://www.ccailab.top",
+  "buildTime": "2026-07-25T14:38:58.916Z",
+  "features": [
+    "Fetch Xiaohongshu note detail by share link/text",
+    "Fetch Xiaohongshu user notes by user share link/text",
+    "Write Xiaohongshu note data into Feishu Base"
+  ]
+}
