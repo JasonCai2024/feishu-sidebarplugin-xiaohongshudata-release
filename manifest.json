@@ -10,7 +10,7 @@
   "main": "dist/index.html",
   "output": "dist",
   "apiBaseUrl": "https://www.ccailab.top",
-  "buildTime": "2026-07-25T14:38:58.916Z",
+  "buildTime": "2026-07-25T15:07:43.586Z",
   "features": [
     "Fetch Xiaohongshu note detail by share link/text",
     "Fetch Xiaohongshu user notes by user share link/text",

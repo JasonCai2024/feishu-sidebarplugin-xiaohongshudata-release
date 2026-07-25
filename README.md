@@ -2,7 +2,7 @@
 
 ## Release Info
 - Version: 20260725
-- Build time: 2026/7/25 22:38:58
+- Build time: 2026/7/25 23:07:43
 - Frontend entry: dist/index.html
 - API base URL: https://www.ccailab.top
 
